@@ -1,0 +1,17 @@
+{
+  "pancake": {
+    "params": 1872911,
+    "best_val_acc": 85.36,
+    "best_epoch": 38
+  },
+  "tower": {
+    "params": 603151,
+    "best_val_acc": 84.76,
+    "best_epoch": 40
+  },
+  "champion": {
+    "params": 835065,
+    "best_val_acc": 85.83,
+    "best_epoch": 39
+  }
+}
